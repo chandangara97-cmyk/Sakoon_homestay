@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title id="page-title">Journal — Sakoon Homestay</title>
+<title id="page-title">Journal — Sukoon Homestay</title>
 <meta name="description" id="page-desc" content="A note from the homestay journal.">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -11,7 +11,7 @@
 
 <nav class="nav">
   <div class="wrap">
-    <a href="index.html" class="nav-logo">Sakoon <em>Homestay</em></a>
+    <a href="index.html" class="nav-logo">Sukoon <em>Homestay</em></a>
     <ul class="nav-links">
       <li><a href="index.html#about">About</a></li>
       <li><a href="index.html#stay">The Stay</a></li>
@@ -42,7 +42,7 @@
 <footer>
   <div class="wrap">
     <div>
-      <h4>Sakoon Homestay</h4>
+      <h4>Sukoon Homestay</h4>
       <p>Kalpa, Kinnaur District<br>Himachal Pradesh, India</p>
     </div>
     <div>
@@ -51,7 +51,7 @@
       <p><a href="mailto:chandan_panwar@himachalexplorer.in">chandan_panwar@himachalexplorer.in</a></p>
     </div>
   </div>
-  <div class="foot-bottom">© <span id="year"></span> Sakoon Homestay, Kalpa. All rights reserved.</div>
+  <div class="foot-bottom">© <span id="year"></span> Sukoon Homestay, Kalpa. All rights reserved.</div>
 </footer>
 
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
@@ -76,7 +76,7 @@
         document.getElementById('post-meta').innerHTML = '<p>Post not found.</p>';
         return;
       }
-      document.getElementById('page-title').textContent = post.title + ' — Sakoon Homestay';
+      document.getElementById('page-title').textContent = post.title + ' — Sukoon Homestay';
       document.getElementById('page-desc').setAttribute('content', post.excerpt || '');
       document.getElementById('post-meta').innerHTML = `
         <span class="pc-date">${formatDate(post.date)}</span>
